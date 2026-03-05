@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Upload | SecureShare</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../css/custom.css">
+</head>
+
+<body class="bg-slate-900 text-white min-h-screen flex items-center justify-center px-4">
+
+<div class="w-full max-w-xl bg-white/5 backdrop-blur-xl p-8 rounded-2xl">
+  <h2 class="text-2xl font-bold mb-4 text-center">Upload securely</h2>
+
+  <form id="uploadForm">
+    <label class="block text-sm text-gray-300 mb-2">Choose a file</label>
+    <div class="mb-4">
+      <input id="fileInput" type="file" class="w-full p-3 bg-slate-800 rounded-xl input-focus">
+    </div>
+
+    <!-- optional password field -->
+    <label class="block text-sm text-gray-300 mb-2">Password (optional)</label>
+    <div class="mb-4">
+      <input id="passwordInput" type="password" placeholder="leave blank for no password" class="w-full p-3 bg-slate-800 rounded-xl input-focus">
+    </div>
+
+    <!-- expiration hours -->
+    <label class="block text-sm text-gray-300 mb-2">Link expires after (hours)</label>
+    <div class="mb-4">
+      <input id="expiryInput" type="number" min="1" value="24" class="w-full p-3 bg-slate-800 rounded-xl input-focus">
+    </div>
+
+    <div class="mb-4 bg-slate-800 p-3 rounded-lg">
+      <div class="h-2 bg-slate-700 rounded-full overflow-hidden">
+        <div class="progress-inner" style="width:0%"></div>
+      </div>
+      <p class="text-gray-400 text-xs mt-3">Uploading to backend and generating a secure share link...</p>
+    </div>
+
+    <button id="uploadButton" type="submit" class="w-full py-3 bg-indigo-600 rounded-xl hover:bg-indigo-700 transition btn-glow">Upload</button>
+  </form>
+</div>
+
+<!-- Success modal (hidden by default) -->
+<div id="successModal" class="hidden">
+  <div class="modal-backdrop">
+    <div class="modal pop">
+      <h3 class="text-xl font-semibold mb-2">Upload Complete</h3>
+      <p class="text-sm text-gray-300 mb-4">Your file has been uploaded securely. A shareable link has been generated.</p>
+      <div class="flex gap-3">
+        <button id="closeSuccess" class="flex-1 py-2 bg-indigo-700 rounded-xl">Close</button>
+        <a href="share.html" class="flex-1 text-center py-2 bg-emerald-600 rounded-xl">View Link</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="../js/app.js"></script>
+</body>
+</html>

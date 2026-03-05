@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+sqlmodel
+cryptography
+python-multipart
+python-dotenv
+pydantic-settings
+httpx
+pytest

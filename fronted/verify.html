@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Verify Access</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+
+<body class="min-h-screen bg-slate-950 flex items-center justify-center text-white">
+
+<div class="bg-white/5 p-8 rounded-2xl w-96">
+  <h2 class="text-xl font-semibold mb-6 text-center">🔐 Verify Access</h2>
+
+  <input type="password" placeholder="Enter password"
+    class="w-full p-3 bg-slate-800 rounded-xl mb-4">
+
+  <button
+    class="w-full bg-indigo-600 py-3 rounded-xl hover:bg-indigo-700 transition">
+    Verify & Download
+  </button>
+
+  <p id="verifyError" class="text-center text-red-400 text-sm mt-4 hidden">
+    Invalid password
+  </p>
+
+<!-- include shared javascript -->
+<script src="js/app.js"></script>
+</div>
+
+</body>
+</html>

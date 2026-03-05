@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>SecureShare - Secure File Sharing</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- AOS Animations -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/custom.css">
+
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+  </style>
+</head>
+<body class="bg-slate-900 text-white">
+
+<!-- NAVBAR -->
+<nav class="flex justify-between items-center px-10 py-6">
+  <h1 class="text-2xl font-bold">🔐 SecureShare</h1>
+  <a href="pages/upload.html"
+     class="px-5 py-2 bg-indigo-600 rounded-full hover:bg-indigo-700 transition">
+    Upload Files
+  </a>
+</nav>
+
+<!-- HERO -->
+<section class="pt-20 pb-16 px-10 grid md:grid-cols-2 gap-12 items-center">
+
+  <!-- LEFT (Text) -->
+  <div data-aos="fade-right">
+    <h2 class="text-5xl font-bold mb-6">
+      Secure Your Files <br />
+      Share With Confidence
+    </h2>
+    <p class="text-gray-300 text-lg mb-8">
+      Upload and share your files with end-to-end encryption, optional passwords,
+      and time-limited links — ensuring your data stays private and protected.
+    </p>
+    <a href="pages/upload.html"
+       class="inline-block px-8 py-3 bg-indigo-600 rounded-xl font-semibold hover:bg-indigo-700 transition">
+       Get Started Securely
+    </a>
+  </div>
+
+  <!-- RIGHT (Live UI Mock) -->
+  <div class="flex justify-center" data-aos="fade-left">
+    <div class="w-80 bg-white/10 backdrop-blur-xl rounded-2xl p-6 shadow-2xl">
+      <div class="text-sm text-gray-300 flex justify-between mb-2">
+        <span>Uploading</span>
+        <span class="text-emerald-400">Secure</span>
+      </div>
+      <div class="bg-slate-800 p-4 rounded-lg mb-4">
+        <p class="text-gray-400 text-sm">report.pdf</p>
+        <p class="text-white font-medium">File Ready</p>
+      </div>
+      <div class="w-full bg-slate-700 h-2 rounded-full overflow-hidden">
+        <div class="bg-indigo-500 h-2 progress-inner"></div>
+      </div>
+      <p class="text-gray-400 text-xs mt-3">
+        Link expires in <span class="text-white font-semibold">24 hours</span>
+      </p>
+    </div>
+  </div>
+
+</section>
+
+<!-- FEATURES -->
+<section class="px-10 pb-16">
+  <h3 class="text-3xl font-bold text-center mb-12" data-aos="fade-up">
+    Why SecureShare?
+  </h3>
+
+  <div class="grid md:grid-cols-3 gap-10 max-w-6xl mx-auto">
+
+    <div class="bg-white/10 p-6 rounded-xl hover:-translate-y-1 transition"
+         data-aos="fade-up" data-aos-delay="100">
+      <h4 class="text-xl font-semibold mb-2">🔒 Private Encryption</h4>
+      <p class="text-gray-300 text-sm">
+        Files are encrypted before sharing, so only authorized users can access them.
+      </p>
+    </div>
+
+    <div class="bg-white/10 p-6 rounded-xl hover:-translate-y-1 transition"
+         data-aos="fade-up" data-aos-delay="200">
+      <h4 class="text-xl font-semibold mb-2">⏳ Time-Limited Links</h4>
+      <p class="text-gray-300 text-sm">
+        Generate shareable links that automatically expire to limit access duration.
+      </p>
+    </div>
+
+    <div class="bg-white/10 p-6 rounded-xl hover:-translate-y-1 transition"
+         data-aos="fade-up" data-aos-delay="300">
+      <h4 class="text-xl font-semibold mb-2">👤 Controlled Access</h4>
+      <p class="text-gray-300 text-sm">
+        Protect shared content with optional passwords and track access attempts.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- HOW IT WORKS - CINEMATIC INSTRUCTIONS -->
+<section class="px-10 py-20 bg-gradient-to-b from-slate-900 via-slate-800 to-slate-900 relative overflow-hidden">
+  <!-- Cinematic Background Effect -->
+  <div class="absolute inset-0 opacity-30">
+    <div class="absolute top-0 left-1/4 w-96 h-96 bg-indigo-600 rounded-full mix-blend-screen blur-3xl animate-pulse"></div>
+    <div class="absolute bottom-0 right-1/4 w-96 h-96 bg-purple-600 rounded-full mix-blend-screen blur-3xl animate-pulse" style="animation-delay: 1s;"></div>
+  </div>
+
+  <div class="relative z-10">
+    <div class="text-center mb-16" data-aos="fade-up">
+      <h3 class="text-5xl font-black mb-4 bg-gradient-to-r from-indigo-400 via-purple-400 to-pink-400 bg-clip-text text-transparent">
+        How It Works
+      </h3>
+      <p class="text-gray-300 text-lg">Experience the future of secure file sharing</p>
+    </div>
+
+    <div class="max-w-6xl mx-auto">
+      <!-- Cinematic Slides Container -->
+      <div class="relative bg-gradient-to-br from-slate-800/80 to-slate-900/80 rounded-3xl overflow-hidden border border-indigo-500/30 backdrop-blur-xl shadow-2xl" data-aos="zoom-in">
+        <!-- Cinematic Lighting Effect -->
+        <div class="absolute -inset-1 bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 rounded-3xl opacity-20 blur-xl -z-10"></div>
+        
+        <div class="h-[500px] flex items-center justify-center relative overflow-hidden bg-gradient-to-b from-slate-800/50 to-slate-900/50">
+          <div class="absolute inset-0 flex transition-all duration-700 ease-in-out">
+            <!-- Slide 1 -->
+            <div class="slideContent w-full h-full flex flex-col items-center justify-center px-12 text-center opacity-100 scale-100 transition-all duration-700" data-slide="0">
+              <div class="text-8xl mb-8 transform hover:scale-110 transition-transform duration-300 drop-shadow-lg">📁</div>
+              <h4 class="text-4xl font-black mb-6 bg-gradient-to-r from-indigo-300 to-blue-300 bg-clip-text text-transparent">
+                Step 1: Upload Your File
+              </h4>
+              <p class="text-gray-300 text-xl leading-relaxed max-w-xl">
+                Simply select any file from your computer and upload it to SecureShare. Your file starts its secure journey immediately.
+              </p>
+              <div class="mt-8 inline-flex items-center gap-2 px-6 py-3 bg-indigo-600/20 border border-indigo-500/50 rounded-full">
+                <span class="w-2 h-2 bg-indigo-400 rounded-full animate-pulse"></span>
+                <span class="text-sm text-indigo-300">Loading instantly...</span>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="slideContent w-full h-full flex flex-col items-center justify-center px-12 text-center opacity-0 scale-95 absolute transition-all duration-700" data-slide="1">
+              <div class="text-8xl mb-8 transform hover:scale-110 transition-transform duration-300 drop-shadow-lg">🔐</div>
+              <h4 class="text-4xl font-black mb-6 bg-gradient-to-r from-purple-300 to-pink-300 bg-clip-text text-transparent">
+                Step 2: Choose Security Level
+              </h4>
+              <p class="text-gray-300 text-xl leading-relaxed max-w-xl">
+                Add optional password protection and set expiration time. Your file is encrypted end-to-end before leaving your device.
+              </p>
+              <div class="mt-8 inline-flex items-center gap-2 px-6 py-3 bg-purple-600/20 border border-purple-500/50 rounded-full">
+                <span class="w-2 h-2 bg-purple-400 rounded-full animate-pulse"></span>
+                <span class="text-sm text-purple-300">Encryption active...</span>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="slideContent w-full h-full flex flex-col items-center justify-center px-12 text-center opacity-0 scale-95 absolute transition-all duration-700" data-slide="2">
+              <div class="text-8xl mb-8 transform hover:scale-110 transition-transform duration-300 drop-shadow-lg">🔗</div>
+              <h4 class="text-4xl font-black mb-6 bg-gradient-to-r from-cyan-300 to-blue-300 bg-clip-text text-transparent">
+                Step 3: Get Your Secure Link
+              </h4>
+              <p class="text-gray-300 text-xl leading-relaxed max-w-xl">
+                A unique, secure shareable link is generated instantly. Only people with this link can access your file.
+              </p>
+              <div class="mt-8 inline-flex items-center gap-2 px-6 py-3 bg-cyan-600/20 border border-cyan-500/50 rounded-full">
+                <span class="w-2 h-2 bg-cyan-400 rounded-full animate-pulse"></span>
+                <span class="text-sm text-cyan-300">Link generated...</span>
+              </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="slideContent w-full h-full flex flex-col items-center justify-center px-12 text-center opacity-0 scale-95 absolute transition-all duration-700" data-slide="3">
+              <div class="text-8xl mb-8 transform hover:scale-110 transition-transform duration-300 drop-shadow-lg">👥</div>
+              <h4 class="text-4xl font-black mb-6 bg-gradient-to-r from-green-300 to-emerald-300 bg-clip-text text-transparent">
+                Step 4: Share Securely
+              </h4>
+              <p class="text-gray-300 text-xl leading-relaxed max-w-xl">
+                Send the link via email, message, or any platform. Recipients can access your file without needing an account.
+              </p>
+              <div class="mt-8 inline-flex items-center gap-2 px-6 py-3 bg-green-600/20 border border-green-500/50 rounded-full">
+                <span class="w-2 h-2 bg-green-400 rounded-full animate-pulse"></span>
+                <span class="text-sm text-green-300">Ready to share...</span>
+              </div>
+            </div>
+
+            <!-- Slide 5 -->
+            <div class="slideContent w-full h-full flex flex-col items-center justify-center px-12 text-center opacity-0 scale-95 absolute transition-all duration-700" data-slide="4">
+              <div class="text-8xl mb-8 transform hover:scale-110 transition-transform duration-300 drop-shadow-lg">⏰</div>
+              <h4 class="text-4xl font-black mb-6 bg-gradient-to-r from-orange-300 to-red-300 bg-clip-text text-transparent">
+                Step 5: Auto Expire
+              </h4>
+              <p class="text-gray-300 text-xl leading-relaxed max-w-xl">
+                Your file automatically expires after the set time limit. No manual cleanup needed — your data stays controlled.
+              </p>
+              <div class="mt-8 inline-flex items-center gap-2 px-6 py-3 bg-orange-600/20 border border-orange-500/50 rounded-full">
+                <span class="w-2 h-2 bg-orange-400 rounded-full animate-pulse"></span>
+                <span class="text-sm text-orange-300">Timer set...</span>
+              </div>
+            </div>
+
+            <!-- Slide 6 -->
+            <div class="slideContent w-full h-full flex flex-col items-center justify-center px-12 text-center opacity-0 scale-95 absolute transition-all duration-700" data-slide="5">
+              <div class="text-8xl mb-8 transform hover:scale-110 transition-transform duration-300 drop-shadow-lg">✨</div>
+              <h4 class="text-4xl font-black mb-6 bg-gradient-to-r from-pink-300 to-rose-300 bg-clip-text text-transparent">
+                Complete Peace of Mind
+              </h4>
+              <p class="text-gray-300 text-xl leading-relaxed max-w-xl">
+                Track access attempts, monitor downloads, and maintain full control over your shared files. Stay secure, always.
+              </p>
+              <div class="mt-8 inline-flex items-center gap-2 px-6 py-3 bg-pink-600/20 border border-pink-500/50 rounded-full">
+                <span class="w-2 h-2 bg-pink-400 rounded-full animate-pulse"></span>
+                <span class="text-sm text-pink-300">Fully protected...</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cinematic Slide Indicators -->
+        <div class="flex justify-center gap-3 py-8 bg-gradient-to-r from-slate-800/50 to-slate-900/50 border-t border-indigo-500/20 backdrop-blur">
+          <button class="slideIndicator w-3 h-3 rounded-full bg-indigo-500 transition-all duration-300 shadow-lg" data-index="0" onclick="window.goToSlide(0)"></button>
+          <button class="slideIndicator w-3 h-3 rounded-full bg-gray-600 transition-all duration-300 hover:bg-gray-500" data-index="1" onclick="window.goToSlide(1)"></button>
+          <button class="slideIndicator w-3 h-3 rounded-full bg-gray-600 transition-all duration-300 hover:bg-gray-500" data-index="2" onclick="window.goToSlide(2)"></button>
+          <button class="slideIndicator w-3 h-3 rounded-full bg-gray-600 transition-all duration-300 hover:bg-gray-500" data-index="3" onclick="window.goToSlide(3)"></button>
+          <button class="slideIndicator w-3 h-3 rounded-full bg-gray-600 transition-all duration-300 hover:bg-gray-500" data-index="4" onclick="window.goToSlide(4)"></button>
+          <button class="slideIndicator w-3 h-3 rounded-full bg-gray-600 transition-all duration-300 hover:bg-gray-500" data-index="5" onclick="window.goToSlide(5)"></button>
+        </div>
+
+        <!-- Cinematic Navigation -->
+        <div class="flex justify-between items-center px-8 py-6 bg-gradient-to-r from-slate-800/50 to-slate-900/50 border-t border-indigo-500/20 backdrop-blur">
+          <button onclick="window.prevSlide()" class="group px-6 py-3 bg-gradient-to-r from-slate-700 to-slate-800 hover:from-indigo-600 hover:to-purple-600 rounded-xl font-semibold transition-all duration-300 transform hover:scale-105 shadow-lg">
+            <span class="group-hover:mr-2 transition-all">←</span> Previous
+          </button>
+          <div class="flex items-center gap-3">
+            <div class="w-12 h-12 rounded-full bg-gradient-to-r from-indigo-600 to-purple-600 flex items-center justify-center shadow-lg">
+              <span class="text-white font-bold text-lg"><span id="currentSlide">1</span>/6</span>
+            </div>
+          </div>
+          <button onclick="window.nextSlide()" class="group px-6 py-3 bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-pink-600 hover:to-red-600 rounded-xl font-semibold transition-all duration-300 transform hover:scale-105 shadow-lg">
+            Next <span class="group-hover:ml-2 transition-all">→</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- CTA Section -->
+      <div class="text-center mt-12">
+        <a href="pages/upload.html"
+           class="inline-block px-10 py-4 bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-pink-600 hover:to-red-600 rounded-2xl font-bold text-lg transition-all duration-300 transform hover:scale-105 shadow-2xl">
+          🚀 Start Sharing Securely Now
+        </a>
+        <p class="mt-4 text-gray-400 text-sm">No credit card required • Instant setup</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST SECTION -->
+<section class="bg-slate-800 px-10 py-14">
+  <div class="max-w-4xl mx-auto text-center text-gray-300" data-aos="zoom-in">
+    <h4 class="text-2xl font-semibold mb-3">Privacy-First Design</h4>
+    <p class="text-sm">
+      Files are encrypted before leaving your system, and shareable links are
+      generated securely so your data is never exposed to unauthorized access
+      — even we don’t see your file contents.
+    </p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="text-center py-8 text-gray-400">
+  © 2025 SecureShare — Designed for secure collaboration.
+</footer>
+
+<!-- AOS Script -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({ duration: 900, once: true });
+</script>
+<script src="js/app.js"></script>
+</body>
+</html>
